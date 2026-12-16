@@ -38,6 +38,15 @@ Whip.register(function()
     end
 end)
 
+-- Sent again when this resource has started on a player's game (client.lua): whip_core may have handed its page the
+-- theme before that, when theme.css could not load yet. Only while this theme is WHIP's active one.
+RegisterNetEvent('d11_theme:server:resend', function()
+    local src = source
+    if GetResourceState('whip_core') == 'started' and exports.whip_core:GetActiveTheme() == SELF then
+        TriggerClientEvent('whip_core:client:applyTheme', src, SELF)
+    end
+end)
+
 -- Sent again after login: whip_core sends the theme at login, but FiveM's NUI can serve the theme.css cached from the
 -- last session; sending it again swaps the <link> and the page fetches it anew.
 AddEventHandler('whip_core:player:loaded', function(data)

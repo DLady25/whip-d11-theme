@@ -1,7 +1,7 @@
 # D11 Theme for WHIP
 
-> **Installing?** Follow [INSTALL.md](INSTALL.md) (English and Português): the whole D11 set on a stock whip_core
-> 1.2.0, step by step, with the patch order, server.cfg and what to check in the console.
+> **Installing?** Follow [INSTALL.md](INSTALL.md) (English and Português): the whole D11 set, step by step, with the
+> patch order, server.cfg and what to check in the console. d11_theme 1.2.0 is made for whip_core **1.6.3**.
 
 The look we run on District 11 (D11), as a [WHIP](https://github.com/WHIPFX/whip_core) theme: dark opaque cards, no
 glass, italic Quantico titles, pill chips and buttons, blue only as a detail. It redeclares whip_core's tokens
@@ -14,7 +14,7 @@ detail back to WHIP's base look.
 | `theme.css` | The tokens: surfaces, borders, radii, text, colours, slots, fonts. Everything WHIP draws picks them up. |
 | `css/menus.css` | Titles, dialogs, text on screen and progress bar, objectives, pause menu, character select, death screen, radial menu. |
 | `css/inventory.css` | WHIP's own inventory, tooltip and right-click menu, and the quick-access bar. |
-| `css/notify.css` | The top-right notifications. |
+| `css/notify.css` | The top-right notifications (whip_core 1.6's cards: WHIP's disc stays as the clock, the card goes dark with a side edge in the type's colour). |
 | `css/creator.css` | The character editor: a column of cards on the left, the chosen piece on a card on the right, 3-per-row photo grid. |
 
 **With [d11_hud](https://github.com/DLady25/whip-d11-hud)** (1.1.0 or newer) there is nothing to edit: the theme takes
@@ -49,8 +49,17 @@ The server console says `[d11_theme] on` when it is applied.
 
 ## Requirements
 
-- whip_core 1.0.1 or newer.
+- whip_core 1.6 or newer (made for 1.6.3). On older whip_core use d11_theme 1.1.0: whip_core 1.6 rebuilt the
+  top-right notifications and `css/notify.css` follows the new ones.
 - Optional: d11_hud (its HUD layer), d11_inventory (our inventory renderer; this theme dresses WHIP's own inventory).
+
+## Changelog
+
+- **1.2.0**: for whip_core 1.6.3. The top-right notifications follow WHIP's new cards (the 1.1.0 layer pushed them
+  to the right and squashed their disc); the theme is sent again once it has started on a player's game, so the
+  welcome and loading screens get it too, not only after the character loads.
+- **1.1.0**: d11_hud's layer with no manual step.
+- **1.0.1**: loads without d11_hud.
 
 ## License
 
