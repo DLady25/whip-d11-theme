@@ -49,6 +49,13 @@
 #ui-input-overlay .ui-input-el:focus { border-color: var(--ui-accent); box-shadow: none; background: var(--d11-neutral); }
 #ui-input-overlay .ui-input-checkbox { border-radius: 4px; background: var(--d11-neutral); border-color: transparent; }
 #ui-input-overlay .ui-input-checkbox:checked { background: var(--ui-text); border-color: var(--ui-text); }
+/* The tick inside a ticked box. whip_core 1.6.4 draws it as --ui-tick (a background SVG, stroked white);
+   1.6.3 and older drew it with borders. Both are set here: on the D11 look the box is light (--ui-text), so the
+   tick has to be the card's dark ink (#101419), not white. The URL cannot read --d11-card, so the colour is
+   written into it (%23101419): keep the two in step. */
+#ui-input-overlay .ui-input-checkbox:checked {
+    --ui-tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23101419' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+}
 #ui-input-overlay .ui-input-checkbox:checked::after { border-color: var(--d11-card); }
 /* pill buttons: confirm = light pill with dark ink */
 .ui-modal .ui-btn {

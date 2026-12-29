@@ -11,7 +11,7 @@
    css/d11_hud.css when it starts and empties it when it stops, so nothing to edit here, with or without d11_hud.
    Always a local file: an @import that does not load would make whip_core drop the whole theme. */
 @import url('css/d11_hud.css?v=1');
-@import url('css/menus.css?v=4');
+@import url('css/menus.css?v=5');
 @import url('css/inventory.css?v=7');
 @import url('css/notify.css?v=3');
 @import url('css/creator.css?v=13');

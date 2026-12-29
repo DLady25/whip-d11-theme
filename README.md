@@ -1,7 +1,7 @@
 # D11 Theme for WHIP
 
 > **Installing?** Follow [INSTALL.md](INSTALL.md) (English and Português): the whole D11 set, step by step, with the
-> patch order, server.cfg and what to check in the console. d11_theme 1.2.0 is made for whip_core **1.6.3**.
+> patch order, server.cfg and what to check in the console. d11_theme 1.3.0 is made for whip_core **1.6.4**.
 
 The look we run on District 11 (D11), as a [WHIP](https://github.com/WHIPFX/whip_core) theme: dark opaque cards, no
 glass, italic Quantico titles, pill chips and buttons, blue only as a detail. It redeclares whip_core's tokens
@@ -18,7 +18,7 @@ detail back to WHIP's base look.
 | `css/creator.css` | The character editor: a column of cards on the left, the chosen piece on a card on the right, 3-per-row photo grid. |
 
 **With [d11_hud](https://github.com/DLady25/whip-d11-hud)** (1.1.0 or newer) there is nothing to edit: the theme takes
-d11_hud's layer into its own `css/d11_hud.css` while d11_hud runs (round minimap under the radar ring, rev dial and
+d11_hud's layer into its own `css/d11_hud.css` while d11_hud runs (round minimap, rev dial and
 status gauges hidden, voice as a circle) and empties it when d11_hud stops. Without d11_hud the theme works on its own.
 
 > Replaces `whip_theme_d12` from the old D11 Starter Kit. Remove that one (and its `whip_d12_hud`) before installing.
@@ -49,12 +49,15 @@ The server console says `[d11_theme] on` when it is applied.
 
 ## Requirements
 
-- whip_core 1.6 or newer (made for 1.6.3). On older whip_core use d11_theme 1.1.0: whip_core 1.6 rebuilt the
+- whip_core 1.6 or newer (made for 1.6.4). On older whip_core use d11_theme 1.1.0: whip_core 1.6 rebuilt the
   top-right notifications and `css/notify.css` follows the new ones.
 - Optional: d11_hud (its HUD layer), d11_inventory (our inventory renderer; this theme dresses WHIP's own inventory).
 
 ## Changelog
 
+- **1.3.0**: for whip_core 1.6.4. A ticked box keeps its dark tick: 1.6.4 draws the tick as a background
+  picture (`--ui-tick`) stroked white instead of with borders, and on the D11 look the box itself is light, so the
+  white tick was invisible. Nothing else in 1.6.4 moved under this theme.
 - **1.2.0**: for whip_core 1.6.3. The top-right notifications follow WHIP's new cards (the 1.1.0 layer pushed them
   to the right and squashed their disc); the theme is sent again once it has started on a player's game, so the
   welcome and loading screens get it too, not only after the character loads.
